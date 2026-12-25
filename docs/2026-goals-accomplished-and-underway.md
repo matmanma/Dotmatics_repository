@@ -1,8 +1,8 @@
 # 2026 Goals: Accomplished and Underway
 
-Matthew Miller, Dotmatics administration. Status as of December 15, 2026.
+Matthew Miller, Dotmatics administration. Status as of December 25, 2026.
 
-## Accomplished (11)
+## Accomplished (12)
 
 - **BioELN rollout**: Roll out BioELN to track work using Dotmatics.
 - **FOG ID to MONO ID linking**: Improve linking of FOG ID compounds (real registered compounds) to MONO ID entities (monomers with R-group handles), simplifying the selection of FOG ID compounds for synthesis based on the monomer.
@@ -15,6 +15,7 @@ Matthew Miller, Dotmatics administration. Status as of December 15, 2026.
 - **Single-step sequence registration**: Combine sequence registration, compound annotation and sequence alignment input into a single step.
 - **AI direct database access for SQL**: Use AI that accesses the database directly to create, run and generate SQL queries without writing SQL manually.
 - **Git repo for datasources and Python scripts**: Use a git repo to make it easier to roll back datasources and Python scripts.
+- **Significant Dotmatics license reduction**: Reduce the number of Dotmatics licenses significantly.
 
 ## Underway (7)
 
